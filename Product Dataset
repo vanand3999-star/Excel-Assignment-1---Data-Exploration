@@ -1,0 +1,4 @@
+Dataset Overview - Data set contains 34 products with 6 columns with 2 Numerical & 4 Text 
+Data Description - product pricing and inventory levels
+Data Cleaning Process - 3 duplicate product ID removed
+Final Dataset - contains 31 rows and 6 columns
